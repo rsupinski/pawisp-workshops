@@ -1,0 +1,19 @@
+﻿
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Visual Studio Code
+.vscode/
+
+# System Windows
+Thumbs.db
+Desktop.ini
+
+# Pliki tymczasowe
+*.tmp
+*.log
+
+# Pliki systemowe macOS
+.DS_Store
