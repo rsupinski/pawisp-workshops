@@ -2,52 +2,481 @@
   <html lang="pl">
     <head>
       <meta charset="utf-8">
-	  <meta name="viewport" content="width=device-width" />
+	  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <link rel="stylesheet" type="text/css" href="css/style.css">
       <link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
       <title>Moje podróże — blog podróżniczy</title>
     </head>
     <body>
-        <div>Task 5</div>
-        <div>Task 6</div>
-        <div>Task 7</div>
+        <header id="top">
+            <h1>Podróże małe i duże</h1>
+            <p>
+                Blog podróżniczy o podróżach, które odbyłem lub planuję odbyć...
+                ...
+                Tutaj jaki dłuższy tekst
+            </p>
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="#o-mnie">O mnie</a></li>
+                    <li><a href="#kraje">Kraje, które odwiedziłem</a></li>
+                    <li><a href="#artykuly">Artykuły z podróży</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#plan-podrozy">Plan następnej podróży</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="o-mnie">
+                <h2>O mnie</h2>
+                <img src="img/supel3.png" alt="Zdjęcie Roberta - autora bloga podróżniczego" width="152" height="167">
+                <p>
+                    <em>Cześć!</em> Nazywam się Robert Supiński i <strong>jestem pasjonatem podróży</strong>. Odwiedziłem już kilka krajów i chcę dzielić się swoimi doświadczeniami z innymi.
+                    Na moim blogu znajdziesz relacje z moich podróży, wskazówki dla podróżników oraz inspiracje do odkrywania nowych miejsc.
+                    Planuję również odwiedzenie kolejnych krajów i chcę, aby ten blog był miejscem, gdzie mogę dokumentować swoje przygody i inspirować innych do podróżowania.
+                </p>
+                <p>
+                    Inspiracji do kolejnych wyjazdów szukam wśród relacji od znajomych oraz na stronach:
+                    <a href="https://www.nationalgeographic.com/travel">National Geographic</a>
+                    <a href="https://www.lonelyplanet.com">Lonely Planet</a>
+                </p>
+            </section>
+
+            <section id="kraje">
+                <h2>Kraje, które odwiedziłem</h2>
+                <p>Oto lista krajów, które odwiedziłem w trakcie moich podróży. Każda podróż to dla mnie unikalne doświadczenie, które pozwala mi poznać nowe kultury i tradycje.</p>
+                <ul class="country-list">
+                    <li>
+                        <strong>Polska</strong> - kraj najbliższy mojemu sercu.
+                        <ul>
+                            <li>Białystok</li>
+                            <li>Gdańsk</li>
+                            <li>Kraków</li>
+                            <li>Poznań</li>
+                            <li>Wrocław</li>
+                        </ul>
+                    </li>
+                    <li><strong>Hiszpania</strong> - Zapamiętałem niesamowitą bazylikę Sagrada Familia w Barcelonie.</li>
+                    <li><strong>Włochy</strong> - Warto tam pojechać i zobaczyć miasto na wodzie - Wenecję.</li>
+                    <li><strong>Chorwacja</strong> - Split urzekł mnie swoją architekturą.</li>
+                    <li><strong>Stany Zjednoczone</strong> - Zachwyciły mnie różnorodnością krajobrazów i kulturą.</li>
+                </ul>
+            </section>
+
+            <section id="artykuly">
+                <h2>Artykuły z podróży</h2>
+                <p>Przeczytaj relacje i wspomnienia z moich podróży.</p>
+
+                <ul>
+                    <li><a href="#weekend-w-barcelonie">Weekend w Barcelonie – nie tylko dla fanów piłki nożnej</a></li>
+                    <li><a href="#weekend-w-wenecji">Magiczna Wenecja – śladami Dana Browna</a></li>
+                    <li><a href="#historyczny-split">Historyczny Split – urokliwe miasto z ciekawą historią</a></li>
+                </ul>
+
+                <article id="weekend-w-barcelonie" class="post-card">
+                    <header>
+                        <h3>Weekend w Barcelonie – nie tylko dla fanów piłki nożnej</h3>
+                        <p>Autor: Robert Supiński</p>
+                        <p>Data publikacji: <time datetime="2026-11-07">7 listopada 2026</time></p>
+                    </header>
+
+                    <img src="img/barcelona.png" alt="Widok na panoramę Barcelony" width="600" height="400">
+                    <p>
+                        Barcelona to jedno z najpiękniejszych miast Hiszpanii, które zachwyca połączeniem historii, kultury i nowoczesności. Spacerując jego uliczkami, można podziwiać niezwykłą architekturę Antoniego Gaudíego, w tym słynną bazylikę Sagrada Família i bajkowy Park Güell. Warto również odwiedzić klimatyczną dzielnicę Barri Gòtic, pełną wąskich uliczek, urokliwych placów i zabytkowych budynków.
+                    </p>
+                    <p>
+                        Fani piłki nożnej nie mogą przegapić wizyty na stadionie Camp Nou, gdzie swoje mecze rozgrywa FC Barcelona. To miejsce pełne historii i emocji, które przyciąga kibiców z całego świata.
+                        My <time datetime="2024-01-31">31 stycznia 2024</time> obejrzeliśmy mecz FC Barcelony z Osasuną  na stadionie Estadi Olímpic Lluís Companys, w którym wystąpił Robert Lewandowski.
+                        Było to niezapomniane przeżycie, które pozwoliło poczuć atmosferę hiszpańskiej piłki nożnej na żywo.
+                    </p>
+
+                    <video controls width="600" preload="metadata" poster="img/trening.png">
+                        <source src="media/mecz.mp4" type="video/mp4">
+                        Twoja przeglądarka nie obsługuje odtwarzacza wideo.
+                    </video>
+                    <!--<audio controls preload="metadata">
+                    <source src="media/hymn-stadion.mp3" type="audio/mpeg">
+                    Twoja przeglądarka nie obsługuje odtwarzacza audio.
+                </audio>
+                <details>
+                    <summary>Transkrypcja nagrania ze stadionu</summary>
+                    <p><strong>[00:00] Dźwięk ze stadionu:</strong> <em>głośne rozmowy, muzyki</em></p>
+                    <p><strong>[00:01] Kibic:</strong> Jakiś niezrozumiały tekst.</p>
+                </details>-->
+                    <p>
+                        Miasto ma wyjątkową atmosferę, którą najlepiej poczuć podczas spacerów po słynnej La Rambli, odpoczynku na miejskich plażach czy degustowania lokalnych specjałów w jednej z katalońskich restauracji. Barcelona to idealne miejsce zarówno dla miłośników zwiedzania, jak i osób szukających relaksu, słońca i śródziemnomorskiego klimatu. Każdy znajdzie tu coś dla siebie!
+                        <q>Dla wielu to coś więcej niż miejsce – to stan ducha, który zostaje na długo.</q>
+                    </p>
+                    <blockquote cite="https://www.national-geographic.pl/traveler/kierunki/barcelona-miasto-zaczarowane/">
+                        Barcelona zaczęła swoją wielką karierę europejskiej metropolii przed Wystawą Powszechną 1888 roku. Ze zdjęcia na okładce książki „Gaudi – kamień i ogień” z 2001 roku spogląda młody architekt – przejmująco podobny do Daniela Olbrychskiego z „Ziemi obiecanej”. Zdjęcie zrobiono prawdopodobnie w marcu 1882 roku – Gaudi miał wtedy 30 lat, a jego marzenie właśnie się spełniało: odbyła się uroczystość wmurowania kamienia węgielnego pod Sagrada Familia.
+                    </blockquote>
+
+                    <aside>
+                        <h4>Warto wiedzieć</h4>
+                        <p>W Barcelonie najlepiej korzystać z metra, autobusów i tramwajów. Komunikacja jest dobrze rozwinięta, a wiele atrakcji znajduje się w pobliżu stacji metra.</p>
+                        <p>Z lotniska Barcelona-El Prat można dostać się do centrum specjalnym autobusem Aerobús</p>
+                        <p>Bilety na atrakcje najlepiej kupić online z kilkudniowym, a w przypadku najpopularniejszych miejsc nawet kilkutygodniowym wyprzedzeniem.</p>
+                        <p>Uważaj na kieszonkowców. Szczególną ostrożność zachowaj na La Rambli, w metrze i w zatłoczonych miejscach turystycznych. Telefon i portfel trzymaj w bezpiecznym miejscu.</p>
+                    </aside>
+
+                    <h4>Co warto zobaczyć?</h4>
+                    <ul>
+                        <li>Bazylikę Sagrada Família</li>
+                        <li>Park Güell</li>
+                        <li>Wzgórze Montjuïc</li>
+                    </ul>
+                </article>
+
+                <article id="weekend-w-wenecji" class="post-card">
+                    <header>
+                        <h3>Magiczna Wenecja – śladami Dana Browna</h3>
+                        <p>Autor: Robert Supiński</p>
+                        <p>Data publikacji: <time datetime="2026-11-08">8 listopada 2026</time></p>
+                    </header>
+
+                    <img src="img/wenecja.png" alt="Malowniczy widok na Wenecję" width="600" height="419">
+                    <p>
+                        Wenecja to jedno z najbardziej niezwykłych miast świata, pełne romantycznych kanałów, zabytkowych pałaców i wąskich, klimatycznych uliczek. Spacerując po jej zakamarkach, można poczuć się jak w innej epoce. To właśnie tutaj rozgrywa się część akcji powieści Dana Browna „Inferno”, w której profesor Robert Langdon podąża tropem tajemniczych wskazówek. Plac św. Marka, majestatyczna Bazylika, Pałac Dożów i słynny Most Westchnień tworzą scenerię, która doskonale pasuje do historii pełnych sekretów i zagadek.
+                    </p>
+                    <p>
+                        Podczas wizyty warto wybrać się na przejażdżkę gondolą po Canal Grande, przejść przez słynny Most Rialto i odkryć mniej znane zakątki miasta, gdzie można znaleźć prawdziwy wenecki klimat. Wenecja zachwyca nie tylko architekturą i bogatą historią, ale również atmosferą tajemnicy, która sprawia, że każdy spacer staje się wyjątkową przygodą. To miejsce, w którym przeszłość spotyka się z teraźniejszością, a magia miasta pozostaje w pamięci na długo.
+                    </p>
+
+                    <h4>Co warto zobaczyć?</h4>
+                    <ul>
+                        <li>Plac i Bazylika św. Marka</li>
+                        <li>Pałac Dożów</li>
+                        <li>Most Rialto</li>
+                        <li>Canal Grande</li>
+                    </ul>
+                </article>
+
+                <article id="historyczny-split" class="post-card">
+                    <header>
+                        <h3>Historyczny Split – urokliwe miasto z ciekawą historią</h3>
+                        <p>Autor: Robert Supiński</p>
+                        <p>Data publikacji: <time datetime="2026-11-09">9 listopada 2026</time></p>
+                    </header>
+
+                    <p>
+                        Split to jedno z najpiękniejszych miast chorwackiego wybrzeża, w którym starożytna historia harmonijnie łączy się z nadmorskim klimatem. Największą atrakcją miasta jest imponujący Pałac Dioklecjana, wpisany na Listę Światowego Dziedzictwa <abbr title="United Nations Educational, Scientific and Cultural Organization">UNESCO</abbr> (Organizacja Narodów Zjednoczonych do spraw Oświaty, Nauki i Kultury), zbudowany na przełomie III i IV wieku jako rezydencja rzymskiego cesarza. Spacerując po jego wąskich uliczkach, można podziwiać zabytkowe dziedzińce, kamienne bramy i pozostałości rzymskiej architektury.
+                    </p>
 
 
-        <div>Task 19</div>
-        <section>
-            <h2>Plan podróży</h2>
-            <ol>
-                <li class="wykonano">Wybór terminu – wykonano</li>
-                <li class="wykonano">Rezerwacja lotu – wykonano</li>
-                <li class="wykonano">Rezerwacja noclegu – wykonano</li>
-                <li>Zaplanowanie trasy</li>
-                <li>Pakowanie</li>
-            </ol>
+                    <p>
+                        Split zachwyca nie tylko bogatą historią, ale również wyjątkową atmosferą śródziemnomorskiego miasta. Warto przespacerować się nadmorską promenadą Riva, odpocząć w jednej z klimatycznych kawiarni i wybrać się na wzgórze Marjan, skąd rozciągają się piękne widoki na miasto i Adriatyk. Liczne restauracje serwujące chorwackie specjały, urokliwe kamienice i bliskość malowniczych plaż sprawiają, że Split jest doskonałym miejscem zarówno do zwiedzania, jak i wypoczynku.
+                    </p>
 
-            <label for="postep-podrozy">Postęp przygotowań</label>
-            <progress id="postep-podrozy" value="3" max="5"></progress>
-            <span>Ukończono 3 z 5 kroków</span>
-
-            <h2>Spacer po mieście</h2>
-            <p>Spacer po najciekawszych uliczkach Rzymu i zwiedzanie zabytków.</p>
-            <label for="trudnosc-spaceru">Trudność spaceru</label>
-            <meter id="trudnosc-spaceru" min="1" max="5" value="2"></meter>
-            <span>2 na 5</span>
+                    <h4>Co warto zobaczyć?</h4>
+                    <ul>
+                        <li>Pałac Dioklecjana</li>
+                        <li>Perystyl</li>
+                        <li>Katedra św. Dujama</li>
+                    </ul>
+                </article>
+            </section>
 
 
-            <h2>Lista krajów</h2>
-            <ul>
-                <li><data value="IT">Włochy</data></li>
-            </ul>
+            <section id="galeria">
+                <h2>Galeria</h2>
+                <p>
+                    Tutaj możesz zobaczyć zdjęcia z moich podróży. Każda fotografia to opowieść o miejscu, które odwiedziłem.
+                </p>
+                <figure>
+                    <a href="img/sagrada_b.png" target="_blank" rel="noopener"><img src="img/sagrada.png" alt="Zdjęcie Sagrady Familia w Barcelonie" width="150" height="199"></a>
+                    <figcaption>
+                        Sagrada Família – imponująca bazylika w Barcelonie, której budowa zbliża się do ukończenia. Zdjęcie wykonane <time datetime="2024-01-31">31 stycznia 2024</time>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <a href="img/puchar_b.png" target="_blank" rel="noopener"><img src="img/puchar.png" alt="Zdjęcie pucharu Champion League zdobytego przez Barcelonę w 2015" width="150" height="199"></a>
+                    <figcaption>
+                        Puchar Ligi Mistrzów zdobyty przez FC Barcelonę <time datetime="2015-06-06">6 czerwca 2015</time> roku, prezentowany w muzeum klubowym na Camp Nou
+                    </figcaption>
+                </figure>
+                <figure>
+                    <a href="img/trening_b.png" target="_blank" rel="noopener"><img src="img/trening.png" alt="Zdjęcie rozgrzewki FC Barcelona" width="150" height="199"></a>
+                    <figcaption>
+                        Rozgrzewka piłkarzy FC Barcelona przed meczem z Osasuną <time datetime="2024-01-31">31 stycznia 2024</time> na stadionie Estadi Olímpic Lluís Companys
+                    </figcaption>
+                </figure>
+            </section>
 
-            <h2>Spis artykułów</h2>
-            <p>Przykładowy wynik dla hasła Rzym</p>
+            <section id="plan-podrozy">
+                <h2>Plan mojej kolejnej podróży</h2>
+                <p>Moim kolejnym celem jest Francja, a w szczególności Paryż.</p>
 
-            <ul>
-                <li>Weekend w <mark>Rzymie</mark></li>
-            </ul>
-        </section>
+                <ol>
+                    <li>Wybór dogodnego terminu w czerwcu 2027.</li>
+                    <li>Zakup biletów lotniczych oraz rezerwacja samochodu na miejscu.</li>
+                    <li>Znalezienie noclegów blisko centrum Paryża.</li>
+                    <li>Zaplanowanie szczegółowej trasy zwiedzania atrakcji w Paryżu.</li>
+                    <li>Spakowanie ubrań dopasowanych do słonecznej pogody oraz wygodnych butów.</li>
+                </ol>
+
+                <table>
+                    <caption>Przykładowy budżet weekendu w Paryżu dla jednej osoby</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Wydatek</th>
+                            <th scope="col">Koszt (PLN)</th>
+                            <th scope="col">Uwagi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Lot w obie strony</th>
+                            <td>420 zł</td>
+                            <td>Cena za jedną osobę</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Nocleg</th>
+                            <td>300 zł</td>
+                            <td>Dwie noce</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Jedzenie</th>
+                            <td>180 zł</td>
+                            <td>Trzy dni</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Transport miejski</th>
+                            <td>60 zł</td>
+                            <td>Przejazdy na miejscu</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th scope="row">Razem</th>
+                            <td>960 zł</td>
+                            <td>Budżet ćwiczeniowy</td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <!-- 1. Przycisk otwierający okno modalne -->
+                <button type="button" id="otworz-pakowanie">Otwórz listę rzeczy do spakowania</button>
+                <!-- 2. Okno modalne <dialog> -->
+                <dialog id="pakowanie" aria-labelledby="tytul-pakowania">
+                    <h3 id="tytul-pakowania">Co spakować?</h3>
+                    <ul>
+                        <li>Dokument tożsamości</li>
+                        <li>Butelka wody</li>
+                        <li>Wygodne buty</li>
+                        <li>Powerbank</li>
+                    </ul>
+                    <button type="button" id="zamknij-pakowanie">Zamknij</button>
+                </dialog>
 
 
+                <label for="postep-podrozy">Postęp przygotowań</label>
+                <progress id="postep-podrozy" value="3" max="5">3 z 5</progress>
+                <span>Ukończono 3 z 5 kroków</span>
+
+                <h3>Spacer po mieście</h3>
+                <p>Spacer po najciekawszych uliczkach Paryża i zwiedzanie zabytków.</p>
+                <label for="trudnosc-spaceru">Trudność spaceru</label>
+                <meter id="trudnosc-spaceru" min="1" max="5" value="2">2 na 5</meter>
+                <span>2 na 5</span>
+
+
+                <h3>Lista krajów</h3>
+                <ul>
+                    <li><data value="FR">Francja</data></li>
+                    <li><data value="TR">Turcja</data></li>
+                </ul>
+
+                <h3>Spis artykułów</h3>
+                <article id="weekend-w-paryzu">
+                    <header>
+                        <h3>Weekend w <mark>Paryżu</mark></h3>
+                        <p>Autor: Robert Supiński</p>
+                        <p>Data publikacji: <time datetime="2026-12-10">10 grudnia 2026</time></p>
+                    </header>
+
+                    <h4>Mapa spaceru</h4>
+                    <p>
+                        Zacznij przy Katedrze Notre-Dame, przejdź wzdłuż Sekwany obok Luwru i zakończ przy Wieży Eiffla.
+                    </p>
+
+                    <!--Paryż -->
+                    <iframe title="Mapa centrum Paryża" width="600" height="350" loading="lazy" src="https://www.openstreetmap.org/export/embed?bbox=2.3307538032531743%2C48.84600796705691%2C2.366588115692139%2C48.85823523708224&amp;layer=mapnik"></iframe>
+                    <a href="https://www.openstreetmap.org/#map=16/48.85212/2.34867" target="_blank">Otwórz mapę centrum Paryża w OpenStreetMap</a>
+                    <figure>
+                        <svg viewBox="0 0 600 180" width="600" height="180"
+                             style="max-width: 100%; height: auto"
+                             role="img" aria-labelledby="tytul-trasy-svg">
+                            <title id="tytul-trasy-svg">Schemat spaceru po Paryżu</title>
+                            <polyline points="85,105 300,60 515,105"
+                                      fill="none" stroke="#145a83" stroke-width="5" />
+                            <g fill="#145a83">
+                                <circle cx="85" cy="105" r="9" />
+                                <circle cx="300" cy="60" r="9" />
+                                <circle cx="515" cy="105" r="9" />
+                            </g>
+                            <g fill="#222" font-family="sans-serif" font-size="17" text-anchor="middle">
+                                <text x="85" y="135">Katedra Notre-Dame</text>
+                                <text x="300" y="90">Luwr</text>
+                                <text x="515" y="135">Wieży Eiffla</text>
+                            </g>
+                        </svg>
+                        <figcaption>Trasa spaceru: Katedra Notre-Dame → Luwr → Wieża Eiffla.</figcaption>
+                    </figure>
+
+
+                    <!--Rzym -->
+                    <!--<iframe title="Mapa centrum Rzymu" width="600" height="350" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=12.472%2C41.885%2C12.499%2C41.906&layer=mapnik"></iframe>
+    <a href="https://www.openstreetmap.org/#map=15/41.895/12.486" target="_blank">Otwórz mapę centrum Rzymu w OpenStreetMap</a>
+    <figure>
+        <svg viewBox="0 0 600 180" width="600" height="180"
+             style="max-width: 100%; height: auto"
+             role="img" aria-labelledby="tytul-trasy-svg">
+            <title id="tytul-trasy-svg">Schemat spaceru po Rzymie</title>
+            <polyline points="85,105 300,60 515,105"
+                      fill="none" stroke="#145a83" stroke-width="5" />
+            <g fill="#145a83">
+                <circle cx="85" cy="105" r="9" />
+                <circle cx="300" cy="60" r="9" />
+                <circle cx="515" cy="105" r="9" />
+            </g>
+            <g fill="#222" font-family="sans-serif" font-size="17" text-anchor="middle">
+                <text x="85" y="135">Koloseum</text>
+                <text x="300" y="90">Piazza Venezia</text>
+                <text x="515" y="135">Panteon</text>
+            </g>
+        </svg>
+        <figcaption>Trasa spaceru: Koloseum → Piazza Venezia → Panteon.</figcaption>
+    </figure>-->
+
+
+                    <figure>
+                        <canvas id="trasa-canvas" width="600" height="180"
+                                style="max-width: 100%; height: auto"
+                                role="img" aria-label="Schemat spaceru po Paryżu">
+                            Schemat spaceru po Paryżu. Kolejność przystanków podano pod rysunkiem.
+                        </canvas>
+                        <figcaption>Trasa spaceru: Katedra Notre-Dame → Luwr → Wieża Eiffla.</figcaption>
+                    </figure>
+
+
+
+                    <object data="./plan-paryz.pdf" type="application/pdf" width="600" height="400">
+                        <p>Twoja przeglądarka nie obsługuje osadzania plików PDF. <a href="./plan-paryz.pdf">Kliknij tutaj, aby pobrać plan podróży.</a></p>
+                    </object>
+                    <embed src="./plan-paryz.pdf" type="application/pdf" width="600" height="400" />
+                </article>
+            </section>
+
+                <section id="faq">
+                    <h2>Najczęstsze pytania</h2>
+
+                    <details>
+                        <summary>Gdzie zaczyna się spacer?</summary>
+                        <p>
+                            Rozpocznij zwiedzanie od Sagrada Família, najsłynniejszej bazyliki Barcelony zaprojektowanej przez Antoniego Gaudíego. Następnie przejdź do Casa Batlló, podziwiając po drodze architekturę eleganckiej alei Passeig de Gràcia. Kolejnym punktem wycieczki będzie Plaça de Catalunya, jeden z głównych placów miasta. Na zakończenie skieruj się do Katedry w Barcelonie, położonej w malowniczej Dzielnicy Gotyckiej, gdzie warto pospacerować wąskimi, zabytkowymi uliczkami.
+                            Cała trasa liczy około 4,2 km i zajmuje około 50 minut marszu, bez uwzględniania czasu na zwiedzanie.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>Co zabrać na spacer?</summary>
+                        <p>
+                            Wodę, wygodne buty i naładowany telefon z mapą.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>Gdzie znajdę więcej szczegółów?</summary>
+                        <p>
+                            Zobacz artykuł
+                            <a href="#weekend-w-barcelonie">Weekend w Barcelonie</a>.
+                        </p>
+                    </details>
+                </section>
+
+
+</main>
+        <footer id="kontakt">
+            <h2>Napisz do mnie</h2>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Dane kontaktowe</legend>
+
+                    <label for="imie">Imię</label>
+                    <input type="text" id="imie" name="imie" placeholder="np. Anna">
+
+                    <label for="email">Adres e-mail</label>
+                    <input type="email" id="email" name="email" placeholder="anna@example.com" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Wiadomość</legend>
+
+                    <label for="temat">Temat</label>
+                    <input type="text" id="temat" name="temat" placeholder="Weekend w Barcelonie">
+
+                    <label for="wiadomosc">Treść wiadomości</label>
+                    <textarea id="wiadomosc" name="wiadomosc" rows="5" placeholder="Czy tę trasę da się przejść z dziećmi?" required></textarea>
+                </fieldset>
+
+                <button type="submit">Wyślij wiadomość</button>
+            </form>
+
+            <p>
+                Autor Robert Supiński, 2026
+                | Kontakt z autorem: <a href="mailto:spod-443rs@ms.wwsi.edu.pl">kontakt@mojblog.pl</a>
+                | <a href="#top">Wróć na górę</a>
+            </p>
+        </footer>
+
+        <script>
+         var przyciskOtworz = document.getElementById('otworz-pakowanie');
+         var oknoPakowanie = document.getElementById('pakowanie');
+         var przyciskZamknij = document.getElementById('zamknij-pakowanie');
+
+         przyciskOtworz.addEventListener('click', () => {
+             oknoPakowanie.showModal();
+         });
+
+         przyciskZamknij.addEventListener('click', () => {
+             oknoPakowanie.close();
+         });
+
+
+            {
+                const canvas = document.getElementById("trasa-canvas");
+                const context = canvas.getContext("2d");
+
+                if (context) {
+                    const stops = [
+                        { name: "Katedra Notre-Dame", x: 85, y: 105 },
+                        { name: "Luwr", x: 300, y: 60 },
+                        { name: "Wieży Eiffla", x: 515, y: 105 },
+                    ];
+                    const [start, ...remainingStops] = stops;
+
+                    context.strokeStyle = "#145a83";
+                    context.lineWidth = 5;
+                    context.beginPath();
+                    context.moveTo(start.x, start.y);
+                    for (const stop of remainingStops) {
+                        context.lineTo(stop.x, stop.y);
+                    }
+                    context.stroke();
+
+                    context.font = "17px sans-serif";
+                    context.textAlign = "center";
+                    for (const stop of stops) {
+                        context.fillStyle = "#145a83";
+                        context.beginPath();
+                        context.arc(stop.x, stop.y, 9, 0, 2 * Math.PI);
+                        context.fill();
+
+                        context.fillStyle = "#222";
+                        context.fillText(stop.name, stop.x, stop.y + 30);
+                    }
+                }
+            }
+
+        </script>
     </body>
   </html>
